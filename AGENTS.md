@@ -230,9 +230,9 @@ consecutive-failure circuit breaker if it ever bites a real consumer.
   One logical change per commit; body explains why, not what.
 - When the base moves, rebase (`git fetch origin && git rebase origin/master`),
   never merge `master` into the branch.
-- Cross-repo or contract-changing work follows the workspace Superpowers
-  three-phase workflow (brainstorming, writing-plans, executing-plans); its
-  specs and plans live at the workspace root, never in this repo.
+- Cross-repo or contract-changing work follows the 3-phase workflow
+  (brainstorm, plan, execute with TDD); its specs and plans live at the
+  workspace root, never in this repo.
 - Do not claim verified, done or green without the command output behind it.
   Paste the exact commands and results in the PR body.
 - Merge and release need explicit human approval.

@@ -23,16 +23,15 @@ layer built on top of them, and the native csv/json/xlsx file adapters.
 Source lives in `dagster_magento/`, tests in `tests/` (one module per source
 module). `sandbox/`, `tests/.samples/` and `.venv/` are gitignored.
 
-## Superpowers 3-Phase Workflow
+## 3-Phase Workflow
 
 Cross-repo work, or anything that changes a contract another repository
-depends on, follows the workspace Superpowers workflow in order:
-**brainstorming** (explore intent, requirements and design), **writing-plans**
-(a task-by-task plan with test and implementation sketches) and
-**executing-plans** (strict TDD: failing test first, verify RED, implement,
-verify GREEN, commit that task, then the next). Specs and plans live at the
-workspace root, never in this repository. Do not skip ahead to implementation
-and do not commit while tests are red.
+depends on, follows the 3-phase workflow in order: **Brainstorm**: explore
+intent, requirements and design; **Plan**: a task-by-task plan with test and
+implementation sketches; **Execute**: strict TDD, failing test first, verify
+RED, implement, verify GREEN, commit that task, then the next. Specs and plans
+live at the workspace root, never in this repository. Do not skip ahead to
+implementation and do not commit while tests are red.
 
 ## Branch Naming
 
@@ -97,8 +96,7 @@ weaken its assertion to make it green.
 1. Push your branch and open a PR into `master`.
 2. Fill out `.github/PULL_REQUEST_TEMPLATE.md` (Summary, Why, Changes,
    Validation, Linked Issues).
-3. Link the PR to the plan that produced it when the Superpowers workflow was
-   used.
+3. Link the PR to the plan that produced it when the 3-phase workflow was used.
 4. CI must be green before merge, and the maintainer approves the merge.
 
 ## Privacy Boundary
